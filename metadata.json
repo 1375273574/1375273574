@@ -1,0 +1,6 @@
+{
+  "name": "菌潮：六边形生态战役",
+  "description": "基于正六边形地图的菌潮生态演化与文明对抗模拟器。包含落点选择、蜂巢技能树、城市与清除部队反制、同化与加速机制。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
